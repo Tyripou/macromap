@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-11-28T07:45:16.121Z",
+  "updatedAt": "2026-11-28T17:31:07.819Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+        "date": "Nov 28, 2026",
+        "publishedAt": "2026-11-28T16:01:54.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Tether.",
+        "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop"
+      },
       {
         "kind": "catalyst",
         "headline": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
@@ -78,6 +88,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+        "date": "Nov 28, 2026",
+        "publishedAt": "2026-11-28T13:02:18.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, BTC.",
+        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Trump-linked crypto token WLFI plunges 50% to record lows",
+        "date": "Nov 28, 2026",
+        "publishedAt": "2026-11-28T09:32:51.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto.",
+        "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin 'death cross' is coming. Here's what happened after previous 13.",
         "date": "Nov 27, 2026",
         "publishedAt": "2026-11-27T12:16:07.000Z",
@@ -95,26 +125,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, BTC.",
         "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live news: Bitcoin rebounds above $61,000 as AI stocks lead premarket gains",
-        "date": "Nov 27, 2026",
-        "publishedAt": "2026-11-27T11:34:37.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "A tiny payment can expose the IP address behind a bitcoin wallet, developer finds",
-        "date": "Nov 26, 2026",
-        "publishedAt": "2026-11-26T17:30:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds"
       }
     ],
     "btc-etf-flows": [
@@ -140,6 +150,16 @@
       }
     ],
     "equities": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+        "date": "Nov 28, 2026",
+        "publishedAt": "2026-11-28T13:02:18.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bear market.",
+        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
+      },
       {
         "kind": "catalyst",
         "headline": "Ether, DeFi fall twice as hard as bitcoin as equities selloff resumes",
@@ -319,6 +339,10 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+    "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+    "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
+    "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
     "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports",
     "https://www.coindesk.com/daybook-us/2026/11/27/bitcoin-death-cross-is-coming-here-s-what-happened-after-previous-13",
     "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
@@ -714,10 +738,6 @@
     "https://www.coindesk.com/markets/2026/11/03/bitcoin-s-price-chart-is-flashing-a-red-signal",
     "https://www.coindesk.com/markets/2026/11/03/bitcoin-miner-cipher-posts-usd31-million-profit-as-ai-pivot-begins",
     "https://www.coindesk.com/markets/2026/11/03/binance-has-spent-half-its-safu-bitcoin-about-usd580-million-worth-data-shows",
-    "https://www.coindesk.com/tech/2026/11/03/arbitrum-s-council-moved-usd30-million-of-binance-hack-funds-without-the-hacker-s-key",
-    "https://www.coindesk.com/markets/2026/11/03/bitcoin-drops-below-usd77-000-as-chip-rout-deepens-ahead-of-u-s-midterm-vote",
-    "https://www.coindesk.com/opinion/2026/11/02/big-crypto-wants-the-one-thing-it-can-t-buy-your-vote",
-    "https://www.coindesk.com/markets/2026/11/02/bitcoin-traders-eye-post-election-rally-as-exchange-outflows-point-to-supply-squeeze",
-    "https://www.coindesk.com/tech/2026/11/02/eu-entity-suspected-of-losing-usd106-million-from-crypto-exchange-accounts-zachxbt-says"
+    "https://www.coindesk.com/tech/2026/11/03/arbitrum-s-council-moved-usd30-million-of-binance-hack-funds-without-the-hacker-s-key"
   ]
 }
