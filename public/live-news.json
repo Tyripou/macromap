@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-11-30T08:18:19.842Z",
+  "updatedAt": "2026-11-30T22:31:20.758Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto powers daily payments across Latin America, frequently without users knowing",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T15:08:11.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : stablecoins.",
+        "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing"
+      },
       {
         "kind": "catalyst",
         "headline": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
@@ -31,19 +41,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : stablecoins.",
         "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin",
-        "date": "Nov 27, 2026",
-        "publishedAt": "2026-11-27T10:51:27.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoin.",
-        "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
       }
     ],
     "nasdaq": [
+      {
+        "kind": "catalyst",
+        "headline": "Live updates: Bitcoin closes out November near the lows, losing nearly 25%",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T12:10:44.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T09:59:46.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
+      },
       {
         "kind": "catalyst",
         "headline": "Live news: Bitcoin rebounds above $61,000 as AI stocks lead premarket gains",
@@ -63,29 +83,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Nasdaq.",
         "link": "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin climbs from lows as markets attempt midday bounce",
-        "date": "Nov 25, 2026",
-        "publishedAt": "2026-11-25T08:35:47.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq.",
-        "link": "https://www.coindesk.com/business/2026/11/25/live-updates-bitcoin-slips-back-under-usd60-000-as-hype-leads-altcoins-lower"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Nvidia soars as Jensen Huang returns to lead company",
-        "date": "Nov 23, 2026",
-        "publishedAt": "2026-11-23T14:13:44.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq, Nvidia.",
-        "link": "https://www.coindesk.com/markets/2026/11/23/jensen-huang-returns-as-nvidia-ceo-as-shares-jump-27"
       }
     ],
     "btc": [
+      {
+        "kind": "catalyst",
+        "headline": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T13:11:34.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin, BTC.",
+        "link": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin on course to close worst month since June 2022",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T11:30:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, crypto.",
+        "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
@@ -105,29 +125,19 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : crypto.",
         "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Prediction market court moves will take some time: State of Crypto",
-        "date": "Nov 29, 2026",
-        "publishedAt": "2026-11-29T22:22:44.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Crypto.",
-        "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-        "date": "Nov 28, 2026",
-        "publishedAt": "2026-11-28T19:06:11.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin, crypto.",
-        "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
       }
     ],
     "btc-etf-flows": [
+      {
+        "kind": "catalyst",
+        "headline": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T15:25:16.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin ETF, spot bitcoin ETF.",
+        "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
@@ -174,6 +184,16 @@
     "btc-risk-appetite": [
       {
         "kind": "catalyst",
+        "headline": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T09:59:46.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound",
         "date": "Nov 27, 2026",
         "publishedAt": "2026-11-27T09:49:55.000Z",
@@ -191,26 +211,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : stock market, liquidations.",
         "link": "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin climbs only modestly as Nasdaq soars 6% on Huang return",
-        "date": "Nov 23, 2026",
-        "publishedAt": "2026-11-23T13:01:20.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq.",
-        "link": "https://www.coindesk.com/tech/2026/11/23/live-news-wall-street-rebounds-as-dollar-index-hits-highest-since-march-2025"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin rebounds from 2-year low as Wall Street futures recover",
-        "date": "Nov 23, 2026",
-        "publishedAt": "2026-11-23T11:51:09.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/markets/2026/11/23/bitcoin-rebounds-from-2-year-low-as-wall-street-futures-recover"
       }
     ],
     "fed": [
@@ -243,16 +243,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : the Fed, Fed.",
         "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-hasn-t-paid-its-holders-for-the-risk-it-carries-and-now-gold-is-doing-the-same"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin's 5-year return is nearly zero, great narratives are fading and what's left is the Fed",
-        "date": "Nov 23, 2026",
-        "publishedAt": "2026-11-23T14:43:18.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : the Fed, Fed.",
-        "link": "https://www.coindesk.com/opinion/2026/11/23/bitcoin-s-5-year-return-is-nearly-zero-great-narratives-are-fading-and-what-s-left-is-the-fed"
       }
     ],
     "ecb-europe": [
@@ -327,6 +317,19 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+    "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+    "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+    "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+    "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+    "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+    "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+    "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+    "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+    "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+    "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+    "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+    "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
     "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
     "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
     "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
@@ -713,19 +716,6 @@
     "https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
     "https://www.coindesk.com/policy/2026/11/03/cftc-gets-into-legal-clash-over-stock-perps-after-having-cleared-path-for-crypto-version",
     "https://www.coindesk.com/policy/2026/11/03/justin-sun-seeks-sanctions-against-trump-linked-world-liberty-financial-over-uae-ties",
-    "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
-    "https://www.coindesk.com/business/2026/11/03/amazon-tesla-and-spacex-join-okx-ice-tokenized-stock-objections-as-deadline-looms",
-    "https://www.coindesk.com/business/2026/11/03/stablecoin-governance-group-behind-ousd-sets-out-management-fee-offers-equity-earning-pool",
-    "https://www.coindesk.com/policy/2026/11/03/cftc-clears-perpetual-futures-on-stocks-bringing-crypto-trading-model-to-wall-street",
-    "https://www.coindesk.com/business/2026/11/03/binance-s-usd6-3-billion-hack-began-with-a-fake-job-interview-exchange-says",
-    "https://www.coindesk.com/business/2026/11/03/south-korea-asks-its-biggest-banks-how-a-major-crypto-hack-would-hit-them",
-    "https://www.coindesk.com/business/2026/11/03/cz-warns-of-more-ai-driven-hacks-following-binance-s-historic-usd6-4-billion-heist",
-    "https://www.coindesk.com/business/2026/11/03/lo-tech-raises-usd12-million-to-expand-crypto-trading-into-u-s-and-asia",
-    "https://www.coindesk.com/business/2026/11/03/binance-net-outflows-reach-usd5-3b-after-record-hack-though-ceo-cites-recovery",
-    "https://www.coindesk.com/daybook-us/2026/11/03/bitcoin-is-breaking-a-midterm-election-pattern-going-back-to-2014",
-    "https://www.coindesk.com/business/2026/11/03/ethgas-courts-wall-street-with-ethereum-blockspace-but-compensation-for-missed-trades-is-zero",
-    "https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto",
-    "https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit",
-    "https://www.coindesk.com/business/2026/11/03/tether-holds-150-000-bitcoin-worth-usd11-5-billion-ceo-paolo-ardoino-says"
+    "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack"
   ]
 }
