@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-11-30T00:10:54.340Z",
+  "updatedAt": "2026-11-30T08:18:19.842Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T05:13:26.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : stablecoin.",
+        "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+      },
       {
         "kind": "catalyst",
         "headline": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
@@ -31,16 +41,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : stablecoin.",
         "link": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "South Korea regulator backs bank-controlled stablecoins after months of dispute",
-        "date": "Nov 24, 2026",
-        "publishedAt": "2026-11-24T10:29:14.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoins.",
-        "link": "https://www.coindesk.com/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute"
       }
     ],
     "nasdaq": [
@@ -88,6 +88,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin climbs back above $60,000 as AI rebound lifts Asian stocks",
+        "date": "Nov 30, 2026",
+        "publishedAt": "2026-11-30T04:15:23.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
         "date": "Nov 29, 2026",
         "publishedAt": "2026-11-29T22:37:00.000Z",
@@ -115,16 +125,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin, crypto.",
         "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "date": "Nov 28, 2026",
-        "publishedAt": "2026-11-28T13:02:18.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, BTC.",
-        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
       }
     ],
     "btc-etf-flows": [
@@ -267,18 +267,6 @@
         "link": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin"
       }
     ],
-    "rate-expectations": [
-      {
-        "kind": "catalyst",
-        "headline": "Market rout kills 50 basis points December Fed rate hike bets",
-        "date": "Nov 23, 2026",
-        "publishedAt": "2026-11-23T04:45:47.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : rate hike.",
-        "link": "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets"
-      }
-    ],
     "gold": [
       {
         "kind": "catalyst",
@@ -339,6 +327,8 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+    "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
     "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
     "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
     "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
@@ -736,8 +726,6 @@
     "https://www.coindesk.com/business/2026/11/03/ethgas-courts-wall-street-with-ethereum-blockspace-but-compensation-for-missed-trades-is-zero",
     "https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto",
     "https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit",
-    "https://www.coindesk.com/business/2026/11/03/tether-holds-150-000-bitcoin-worth-usd11-5-billion-ceo-paolo-ardoino-says",
-    "https://www.coindesk.com/markets/2026/11/03/live-news-bitcoin-faces-fifth-weekly-loss-as-midterm-uncertainty-and-apple-warning-weigh-on-markets",
-    "https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor"
+    "https://www.coindesk.com/business/2026/11/03/tether-holds-150-000-bitcoin-worth-usd11-5-billion-ceo-paolo-ardoino-says"
   ]
 }
