@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-05T11:54:43.527Z",
+  "updatedAt": "2026-12-05T20:28:00.767Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Stablecoin.",
+        "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+      },
       {
         "kind": "catalyst",
         "headline": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
@@ -31,16 +41,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : stablecoin.",
         "link": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-        "date": "Dec 2, 2026",
-        "publishedAt": "2026-12-02T13:45:23.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoins.",
-        "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"
       }
     ],
     "nasdaq": [
@@ -88,6 +88,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T17:56:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T14:28:51.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto.",
+        "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
         "date": "Dec 5, 2026",
         "publishedAt": "2026-12-05T09:00:00.000Z",
@@ -105,26 +125,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, crypto.",
         "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-        "date": "Dec 5, 2026",
-        "publishedAt": "2026-12-05T01:33:03.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin, crypto.",
-        "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
-        "date": "Dec 4, 2026",
-        "publishedAt": "2026-12-04T11:55:07.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, BTC.",
-        "link": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally"
       }
     ],
     "btc-etf-flows": [
@@ -189,16 +189,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-        "date": "Nov 28, 2026",
-        "publishedAt": "2026-11-28T13:02:18.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bear market.",
-        "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
       }
     ],
     "btc-risk-appetite": [
@@ -278,6 +268,16 @@
     "dxy": [
       {
         "kind": "catalyst",
+        "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T16:10:48.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : dollar.",
+        "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
         "date": "Dec 4, 2026",
         "publishedAt": "2026-12-04T12:17:26.000Z",
@@ -305,16 +305,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Dollar.",
         "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-        "date": "Dec 1, 2026",
-        "publishedAt": "2026-12-01T15:06:18.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : dollar.",
-        "link": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead"
       }
     ],
     "valuations": [
@@ -330,6 +320,16 @@
       }
     ],
     "us10y": [
+      {
+        "kind": "catalyst",
+        "headline": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T13:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Treasury yields.",
+        "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
@@ -398,9 +398,25 @@
         "why": "L'article évoque : SEC.",
         "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings"
       }
+    ],
+    "btc-usd": [
+      {
+        "kind": "catalyst",
+        "headline": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+        "date": "Dec 5, 2026",
+        "publishedAt": "2026-12-05T16:10:48.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : dollar.",
+        "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+      }
     ]
   },
   "seen": [
+    "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+    "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+    "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+    "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
     "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
     "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
     "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
@@ -796,10 +812,6 @@
     "https://www.coindesk.com/business/2026/11/09/securitize-pushes-into-usd6-trillion-asset-backed-finance-market-with-river-one-acquisition",
     "https://www.coindesk.com/business/2026/11/09/robinhood-backs-tokenization-of-its-stock-on-okx-ice-platform-even-as-most-companies-opt-out",
     "https://www.coindesk.com/tech/2026/11/09/a-bitcoin-block-just-neared-a-2015-transaction-record-but-paid-only-usd180-in-fees",
-    "https://www.coindesk.com/markets/2026/11/09/google-s-ai-chip-push-adds-more-pressure-on-nvidia",
-    "https://www.coindesk.com/business/2026/11/09/north-korean-hackers-are-creating-memecoins-to-wash-loot-from-usd6-3-billion-binance-hack",
-    "https://www.coindesk.com/business/2026/11/09/nyse-picks-avalanche-to-settle-tokenized-stocks-amid-wall-street-s-blockchain-race",
-    "https://www.coindesk.com/business/2026/11/06/solana-lset-for-its-first-tokenized-stock-venue-under-sec-framework-listing-galaxy",
-    "https://www.coindesk.com/business/2026/11/09/trump-says-he-knows-nothing-about-world-liberty-s-uae-ties-as-justin-sun-challenges-filings"
+    "https://www.coindesk.com/markets/2026/11/09/google-s-ai-chip-push-adds-more-pressure-on-nvidia"
   ]
 }
