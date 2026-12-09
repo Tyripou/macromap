@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:21:12.231Z",
+  "updatedAt": "2026-12-09T05:41:47.408Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -68,6 +68,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+        "date": "Dec 9, 2026",
+        "publishedAt": "2026-12-09T04:14:03.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin, BTC.",
+        "link": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+        "date": "Dec 8, 2026",
+        "publishedAt": "2026-12-08T22:50:56.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin, crypto.",
+        "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
         "date": "Dec 8, 2026",
         "publishedAt": "2026-12-08T12:49:16.000Z",
@@ -85,26 +105,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, BTC.",
         "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-crash-prompted-four-firms-to-sell-or-hand-over-1-100-btc-to-repay-loans"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-        "date": "Dec 8, 2026",
-        "publishedAt": "2026-12-08T01:27:08.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
-        "date": "Dec 7, 2026",
-        "publishedAt": "2026-12-07T16:47:27.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, BTC.",
-        "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
       }
     ],
     "btc-etf-flows": [
@@ -127,19 +127,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin ETF, Spot bitcoin ETF, ETF outflow.",
         "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-        "date": "Dec 2, 2026",
-        "publishedAt": "2026-12-02T05:16:57.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin ETFs.",
-        "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish"
       }
     ],
     "equities": [
+      {
+        "kind": "catalyst",
+        "headline": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+        "date": "Dec 8, 2026",
+        "publishedAt": "2026-12-08T23:40:16.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+        "date": "Dec 8, 2026",
+        "publishedAt": "2026-12-08T18:29:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027"
+      },
       {
         "kind": "catalyst",
         "headline": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
@@ -159,29 +169,19 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-        "date": "Dec 3, 2026",
-        "publishedAt": "2026-12-03T16:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
-        "date": "Dec 2, 2026",
-        "publishedAt": "2026-12-02T18:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street"
       }
     ],
     "btc-risk-appetite": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
+        "date": "Dec 8, 2026",
+        "publishedAt": "2026-12-08T18:29:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027"
+      },
       {
         "kind": "catalyst",
         "headline": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
@@ -211,16 +211,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : liquidations.",
         "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-        "date": "Dec 5, 2026",
-        "publishedAt": "2026-12-05T02:11:09.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : tech stocks, Fear & Greed.",
-        "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
       }
     ],
     "fed": [
@@ -308,6 +298,16 @@
       }
     ],
     "valuations": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+        "date": "Dec 9, 2026",
+        "publishedAt": "2026-12-09T05:16:10.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : valuation.",
+        "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation"
+      },
       {
         "kind": "catalyst",
         "headline": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
@@ -511,6 +511,14 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+    "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+    "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+    "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+    "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+    "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+    "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+    "https://www.coindesk.com/business/2026/12/08/crypto-s-wild-west-lending-era-is-ending-as-wall-street-style-risk-managers-take-over-in-2027",
     "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides",
     "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
     "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
@@ -902,14 +910,6 @@
     "https://www.coindesk.com/policy/2026/11/12/kalshi-ends-donald-trump-jr-s-advisory-contract-over-1789-capital-s-polymarket-investment",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
     "https://www.coindesk.com/policy/2026/11/12/illinois-crypto-tax-is-impossible-to-enforce-as-written-crypto-industry-tells-court",
-    "https://www.coindesk.com/business/2026/11/12/dtcc-adds-solana-to-wall-street-tokenization-plans-targeting-2027-rollout",
-    "https://www.coindesk.com/coindesk-indices/2026/11/12/crypto-for-advisors-the-blockchain-built-to-run-financial-markets",
-    "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
-    "https://www.coindesk.com/business/2026/11/12/jupiter-adds-anchorage-backed-usdgo-to-its-usd1-billion-solana-lending-platform",
-    "https://www.coindesk.com/opinion/2026/11/12/the-next-congress-will-write-rules-for-ai-and-emerging-tech-they-should-use-the-stuff-first",
-    "https://www.coindesk.com/markets/2026/11/12/nvidia-shares-plunge-10-as-jensen-huang-resigns",
-    "https://www.coindesk.com/daybook-us/2026/11/12/bitcoin-weakness-erases-september-s-bullish-signal",
-    "https://www.coindesk.com/business/2026/11/12/uk-bank-griffin-raises-usd20-million-to-expand-into-stablecoin-payments",
-    "https://www.coindesk.com/tech/2026/11/12/ethereum-researchers-drop-faster-blocks-to-race-toward-quantum-defenses-in-2027"
+    "https://www.coindesk.com/business/2026/11/12/dtcc-adds-solana-to-wall-street-tokenization-plans-targeting-2027-rollout"
   ]
 }
