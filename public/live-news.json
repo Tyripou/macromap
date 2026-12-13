@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:57:06.334Z",
+  "updatedAt": "2026-12-13T21:30:37.247Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+        "date": "Dec 13, 2026",
+        "publishedAt": "2026-12-13T17:32:11.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, crypto.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+        "date": "Dec 13, 2026",
+        "publishedAt": "2026-12-13T15:31:17.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin, BTC.",
+        "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
         "date": "Dec 12, 2026",
         "publishedAt": "2026-12-12T18:55:27.000Z",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin, BTC.",
         "link": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-        "date": "Dec 12, 2026",
-        "publishedAt": "2026-12-12T13:38:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-        "date": "Dec 11, 2026",
-        "publishedAt": "2026-12-11T23:38:01.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : crypto.",
-        "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning"
       }
     ],
     "btc-etf-flows": [
@@ -162,6 +162,16 @@
     "btc-risk-appetite": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+        "date": "Dec 13, 2026",
+        "publishedAt": "2026-12-13T17:32:11.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
         "date": "Dec 11, 2026",
         "publishedAt": "2026-12-11T05:50:37.000Z",
@@ -189,16 +199,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
-        "date": "Dec 7, 2026",
-        "publishedAt": "2026-12-07T18:54:56.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt"
       }
     ],
     "fed": [
@@ -343,18 +343,6 @@
         "link": "https://www.coindesk.com/daybook-us/2026/12/08/bitcoin-and-the-dollar-are-scrapping-their-usual-fourth-quarter-playbooks"
       }
     ],
-    "financial-conditions": [
-      {
-        "kind": "catalyst",
-        "headline": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-        "date": "Dec 6, 2026",
-        "publishedAt": "2026-12-06T16:31:23.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : VIX.",
-        "link": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
-      }
-    ],
     "cpi": [
       {
         "kind": "catalyst",
@@ -481,6 +469,11 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+    "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+    "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+    "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+    "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
     "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
     "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
     "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
@@ -875,11 +868,6 @@
     "https://www.coindesk.com/policy/2026/11/18/u-s-judge-says-ethereum-has-no-terms-of-use-clears-mit-brothers-of-usd25-million-fraud",
     "https://www.coindesk.com/markets/2026/11/18/bitcoin-s-rare-12-crash-through-its-200-week-average-has-a-bullish-track-record",
     "https://www.coindesk.com/markets/2026/11/18/xrp-whales-moved-usd270-million-during-the-selloff-the-coins-didn-t-go-to-exchanges",
-    "https://www.coindesk.com/policy/2026/11/17/nominee-says-u-s-cftc-must-think-hard-about-public-benefit-of-prediction-markets",
-    "https://www.coindesk.com/markets/2026/11/17/nvidia-tops-estimates-issues-strong-guidance-adds-usd150-billion-to-buyback-authorization",
-    "https://www.coindesk.com/markets/2026/11/17/coinbase-ceo-says-ai-agents-will-account-for-99-9-of-transactions-within-a-decade",
-    "https://www.coindesk.com/policy/2026/11/17/predictions-platform-kalshi-complies-with-order-to-halt-trump-mention-contracts",
-    "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027",
-    "https://www.coindesk.com/policy/2026/11/17/u-s-fed-governor-waller-pitches-keeping-central-bank-at-the-center-of-tokenization"
+    "https://www.coindesk.com/policy/2026/11/17/nominee-says-u-s-cftc-must-think-hard-about-public-benefit-of-prediction-markets"
   ]
 }
