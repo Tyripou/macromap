@@ -1,7 +1,17 @@
 {
-  "updatedAt": "2026-12-14T13:59:48.777Z",
+  "updatedAt": "2026-12-15T11:59:29.508Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+        "date": "Dec 14, 2026",
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : stablecoin.",
+        "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+      },
       {
         "kind": "catalyst",
         "headline": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
@@ -31,19 +41,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Stablecoins.",
         "link": "https://www.coindesk.com/business/2026/12/09/stablecoins-had-a-rough-2026-wall-street-and-ai-agents-could-drive-their-next-wave-of-growth"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. OCC, Treasury finishing GENIUS Act stablecoin rules on illicit-finance controls",
-        "date": "Dec 9, 2026",
-        "publishedAt": "2026-12-09T17:01:14.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoin.",
-        "link": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls"
       }
     ],
     "btc": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+        "date": "Dec 15, 2026",
+        "publishedAt": "2026-12-15T04:42:43.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+        "date": "Dec 14, 2026",
+        "publishedAt": "2026-12-14T15:09:46.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months"
+      },
       {
         "kind": "catalyst",
         "headline": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, crypto.",
         "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-        "date": "Dec 13, 2026",
-        "publishedAt": "2026-12-13T17:32:11.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, crypto.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-        "date": "Dec 13, 2026",
-        "publishedAt": "2026-12-13T15:31:17.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin, BTC.",
-        "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate"
       }
     ],
     "btc-etf-flows": [
@@ -105,16 +105,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin ETFs, IBIT.",
         "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-        "date": "Dec 8, 2026",
-        "publishedAt": "2026-12-08T11:37:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : ETF inflows.",
-        "link": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
       }
     ],
     "equities": [
@@ -265,18 +255,6 @@
         "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation"
       }
     ],
-    "us10y": [
-      {
-        "kind": "catalyst",
-        "headline": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
-        "date": "Dec 8, 2026",
-        "publishedAt": "2026-12-08T10:06:51.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : 10-year yield, 10-year.",
-        "link": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5"
-      }
-    ],
     "gold": [
       {
         "kind": "catalyst",
@@ -309,19 +287,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : SEC.",
         "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-        "date": "Dec 7, 2026",
-        "publishedAt": "2026-12-07T23:21:40.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : SEC, Senate.",
-        "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each"
       }
     ],
     "btc-usd": [
+      {
+        "kind": "catalyst",
+        "headline": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+        "date": "Dec 15, 2026",
+        "publishedAt": "2026-12-15T10:46:49.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : dollar.",
+        "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+        "date": "Dec 15, 2026",
+        "publishedAt": "2026-12-15T04:42:43.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : dollar.",
+        "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
@@ -353,30 +341,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : CPI, inflation report, inflation.",
         "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
-      }
-    ],
-    "btc-real-yields": [
-      {
-        "kind": "catalyst",
-        "headline": "Bond pros prefer buying Treasury notes with the 10-year yield above 5%",
-        "date": "Dec 8, 2026",
-        "publishedAt": "2026-12-08T10:06:51.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : 10-year.",
-        "link": "https://www.coindesk.com/markets/2026/12/08/bond-pros-prefer-buying-treasury-notes-with-the-10-year-yield-above-5"
-      }
-    ],
-    "rate-expectations": [
-      {
-        "kind": "catalyst",
-        "headline": "Fed's December rate hike is priced in. Projections for 2027 are the real test",
-        "date": "Dec 8, 2026",
-        "publishedAt": "2026-12-08T05:29:43.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : rate hike.",
-        "link": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test"
       }
     ],
     "fomc": [
@@ -480,9 +444,31 @@
         "why": "L'article évoque : European Central Bank.",
         "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
       }
+    ],
+    "g-usd": [
+      {
+        "kind": "catalyst",
+        "headline": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+        "date": "Dec 15, 2026",
+        "publishedAt": "2026-12-15T10:46:49.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : dollar.",
+        "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+      }
     ]
   },
   "seen": [
+    "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+    "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+    "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+    "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+    "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+    "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+    "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+    "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+    "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+    "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
     "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
     "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
     "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
@@ -872,16 +858,6 @@
     "https://www.coindesk.com/markets/2026/11/19/cz-says-tokenized-anthropic-is-coming-to-bnb-chain-on-ipo-day",
     "https://www.coindesk.com/policy/2026/11/18/another-u-s-appellate-court-goes-against-kalshi-building-the-industry-s-legal-headwinds",
     "https://www.coindesk.com/business/2026/11/18/payward-the-owner-of-crypto-exchange-kraken-is-buying-its-ceo-s-venture-capital-business-tribe",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-    "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
-    "https://www.coindesk.com/business/2026/11/18/a-usd1-5-billion-crypto-startup-is-taking-on-hyperliquid-with-a-wall-street-playbook",
-    "https://www.coindesk.com/coindesk-indices/2026/11/18/crypto-long-and-short-crypto-exchanges-shouldn-t-double-as-the-vault",
-    "https://www.coindesk.com/business/2026/11/18/german-judge-proposes-dropping-movie2k-case-if-operator-hands-over-usd2-56-billion-in-bitcoin",
-    "https://www.coindesk.com/business/2026/11/18/hong-kong-wants-banks-to-use-ai-to-catch-crypto-crime-before-money-disappears",
-    "https://www.coindesk.com/markets/2026/11/18/bitcoin-miner-mara-raises-usd185-million-in-debt-after-selling-usd1-billion-btc-to-repay-loans",
-    "https://www.coindesk.com/markets/2026/11/18/bullish-beats-revenue-estimates-as-institutional-services-offset-sluggish-spot-crypto-volumes",
-    "https://www.coindesk.com/business/2026/11/18/circle-turns-to-dbs-as-banks-build-rival-digital-payment-systems-across-asia",
-    "https://www.coindesk.com/daybook-us/2026/11/18/blaming-anthropic-s-ipo-for-bitcoin-s-slide-is-easy-to-believe-but-flawed-analysts-say",
-    "https://www.coindesk.com/markets/2026/11/18/bitcoin-drops-as-nvidia-earnings-report-drives-stock-index-futures-higher"
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
   ]
 }
