@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:12:26.009Z",
+  "updatedAt": "2026-12-17T00:03:06.202Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "For the first time in three years, bitcoin is falling harder than other coins",
+        "date": "Dec 16, 2026",
+        "publishedAt": "2026-12-16T18:22:25.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+        "date": "Dec 16, 2026",
+        "publishedAt": "2026-12-16T17:53:34.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto.",
+        "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin's obituaries are back, and that's a good thing",
         "date": "Dec 16, 2026",
         "publishedAt": "2026-12-16T14:00:00.000Z",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, crypto.",
         "link": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-        "date": "Dec 16, 2026",
-        "publishedAt": "2026-12-16T03:20:01.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-        "date": "Dec 15, 2026",
-        "publishedAt": "2026-12-15T17:03:53.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product"
       }
     ],
     "btc-etf-flows": [
@@ -201,19 +201,19 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Federal Reserve.",
         "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Federal Reserve issues FOMC statement",
-        "date": "Dec 9, 2026",
-        "publishedAt": "2026-12-09T19:00:00.000Z",
-        "source": "Federal Reserve (politique monétaire)",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Federal Reserve.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       }
     ],
     "btc-regulation": [
+      {
+        "kind": "catalyst",
+        "headline": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+        "date": "Dec 16, 2026",
+        "publishedAt": "2026-12-16T18:50:08.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : CFTC, Senate.",
+        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
+      },
       {
         "kind": "catalyst",
         "headline": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
@@ -223,16 +223,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : CFTC.",
         "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-        "date": "Dec 9, 2026",
-        "publishedAt": "2026-12-09T23:37:07.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Clarity Act, House.",
-        "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act"
       }
     ],
     "btc-usd": [
@@ -287,28 +277,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : CPI, inflation report, inflation.",
         "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-falls-back-to-usd49-000-ahead-of-u-s-cpi-inflation-report"
-      }
-    ],
-    "fomc": [
-      {
-        "kind": "catalyst",
-        "headline": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-        "date": "Dec 9, 2026",
-        "publishedAt": "2026-12-09T19:00:00.000Z",
-        "source": "Federal Reserve (politique monétaire)",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : FOMC, Federal Open Market Committee.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Federal Reserve issues FOMC statement",
-        "date": "Dec 9, 2026",
-        "publishedAt": "2026-12-09T19:00:00.000Z",
-        "source": "Federal Reserve (politique monétaire)",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : FOMC.",
-        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       }
     ],
     "nasdaq": [
@@ -441,6 +409,10 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+    "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+    "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+    "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
     "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
     "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
     "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
@@ -836,10 +808,6 @@
     "https://www.coindesk.com/markets/2026/11/20/this-bitcoin-miner-sold-267-btc-to-clear-usd22-million-debt-it-still-may-not-survive",
     "https://www.coindesk.com/markets/2026/11/20/big-money-bought-a-net-usd4-billion-of-bitcoin-funds-in-q3-ending-9-months-of-selling",
     "https://www.coindesk.com/tech/2026/11/20/ethereum-s-next-big-upgrade-is-pushed-into-2027-by-apps-it-would-break",
-    "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs",
-    "https://www.coindesk.com/markets/2026/11/20/bitcoin-hits-four-month-low-after-anthropic-s-ipo-as-tech-stocks-wilt",
-    "https://www.coindesk.com/business/2026/11/19/sky-s-usds-stablecoin-shrinks-35-as-usd1-5-billion-exits-reserves-after-illicit-finance-report",
-    "https://www.coindesk.com/policy/2026/11/19/trump-s-democratic-sec-pick-suggests-tokenization-policy-deserves-full-rule-process",
-    "https://www.coindesk.com/markets/2026/11/19/anthropic-opens-for-trade-at-usd11-50-up-34-from-ipo-price"
+    "https://www.coindesk.com/markets/2026/11/20/vaneck-drops-gemini-as-custodian-of-its-bitcoin-ether-and-sol-etfs"
   ]
 }
