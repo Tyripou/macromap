@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:59:57.066Z",
+  "updatedAt": "2026-12-17T19:44:14.375Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -31,19 +31,29 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Tether.",
         "link": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-        "date": "Dec 10, 2026",
-        "publishedAt": "2026-12-10T16:25:10.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoins.",
-        "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
       }
     ],
     "btc": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+        "date": "Dec 17, 2026",
+        "publishedAt": "2026-12-17T16:11:38.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Crypto.",
+        "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
+        "date": "Dec 17, 2026",
+        "publishedAt": "2026-12-17T16:09:17.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto.",
+        "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin's scariest signal is here and it has a bullish history",
@@ -63,26 +73,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "For the first time in three years, bitcoin is falling harder than other coins",
-        "date": "Dec 16, 2026",
-        "publishedAt": "2026-12-16T18:22:25.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
-        "date": "Dec 16, 2026",
-        "publishedAt": "2026-12-16T17:53:34.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : crypto.",
-        "link": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
       }
     ],
     "btc-etf-flows": [
@@ -127,16 +117,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-        "date": "Dec 10, 2026",
-        "publishedAt": "2026-12-10T15:20:32.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street, Nasdaq.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq"
       }
     ],
     "btc-risk-appetite": [
@@ -191,16 +171,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Fed.",
         "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-        "date": "Dec 10, 2026",
-        "publishedAt": "2026-12-10T16:25:10.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Federal Reserve.",
-        "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
       }
     ],
     "btc-regulation": [
@@ -277,26 +247,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : tech stocks.",
         "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-        "date": "Dec 10, 2026",
-        "publishedAt": "2026-12-10T15:20:32.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-        "date": "Dec 10, 2026",
-        "publishedAt": "2026-12-10T13:55:11.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board"
       }
     ],
     "oil": [
@@ -385,6 +335,10 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+    "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+    "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+    "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
     "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
     "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
     "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
@@ -780,10 +734,6 @@
     "https://www.coindesk.com/daybook-us/2026/11/20/bitcoin-stocks-and-gold-traders-getting-nervous-and-volatility-gauges-are-surging",
     "https://www.coindesk.com/markets/2026/11/20/bitcoin-drops-for-third-straight-day-as-asian-tech-shares-slide",
     "https://www.coindesk.com/business/2026/11/20/coinbase-targets-first-half-2027-for-its-own-prediction-market-contracts",
-    "https://www.coindesk.com/markets/2026/11/20/cftc-tells-hyperliquid-and-crypto-rivals-no-special-rules-for-onchain-trading",
-    "https://www.coindesk.com/markets/2026/11/20/cathie-wood-s-ark-invest-piled-into-anthropic-ipo-buying-usd90-million-worth-of-shares",
-    "https://www.coindesk.com/markets/2026/11/20/wrapped-monero-token-plunges-99-as-issuer-linked-wallet-sells-usd13-5-million",
-    "https://www.coindesk.com/markets/2026/11/20/here-s-what-s-crashing-gold-and-likely-weighing-on-bitcoin-too",
-    "https://www.coindesk.com/markets/2026/11/20/crypto-traders-have-anthropic-trading-below-its-first-nasdaq-close-on-hyperliquid"
+    "https://www.coindesk.com/markets/2026/11/20/cftc-tells-hyperliquid-and-crypto-rivals-no-special-rules-for-onchain-trading"
   ]
 }
