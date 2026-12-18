@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:32:31.372Z",
+  "updatedAt": "2026-12-18T09:32:56.157Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T07:52:10.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, cryptocurrencies.",
+        "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T05:30:56.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
         "date": "Dec 17, 2026",
         "publishedAt": "2026-12-17T16:11:38.000Z",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : crypto.",
         "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin's scariest signal is here and it has a bullish history",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T12:22:17.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T09:38:54.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters"
       }
     ],
     "btc-etf-flows": [
@@ -149,16 +149,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-        "date": "Dec 11, 2026",
-        "publishedAt": "2026-12-11T05:50:37.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : tech stocks.",
-        "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
       }
     ],
     "fed": [
@@ -342,9 +332,23 @@
         "why": "L'article évoque : 10-year yield, 10-year.",
         "link": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk"
       }
+    ],
+    "boj-japan": [
+      {
+        "kind": "catalyst",
+        "headline": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T07:52:10.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bank of Japan, yen.",
+        "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+      }
     ]
   },
   "seen": [
+    "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+    "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
     "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
     "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
     "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
@@ -742,8 +746,6 @@
     "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut",
     "https://www.coindesk.com/tech/2026/11/20/bitcoin-bots-pounced-within-seconds-when-researchers-exposed-their-keys",
     "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-    "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market",
-    "https://www.coindesk.com/daybook-us/2026/11/20/bitcoin-stocks-and-gold-traders-getting-nervous-and-volatility-gauges-are-surging",
-    "https://www.coindesk.com/markets/2026/11/20/bitcoin-drops-for-third-straight-day-as-asian-tech-shares-slide"
+    "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market"
   ]
 }
