@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:32:56.157Z",
+  "updatedAt": "2026-12-18T17:42:17.965Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin’s year in summary: More pain, less gain",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T12:22:40.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T10:37:46.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
         "date": "Dec 18, 2026",
         "publishedAt": "2026-12-18T07:52:10.000Z",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin.",
         "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T16:11:38.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Crypto.",
-        "link": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T16:09:17.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : crypto.",
-        "link": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
       }
     ],
     "btc-etf-flows": [
@@ -117,16 +117,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street, Dow.",
         "link": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-        "date": "Dec 11, 2026",
-        "publishedAt": "2026-12-11T15:24:33.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included"
       }
     ],
     "btc-risk-appetite": [
@@ -240,6 +230,16 @@
     "nasdaq": [
       {
         "kind": "catalyst",
+        "headline": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+        "date": "Dec 18, 2026",
+        "publishedAt": "2026-12-18T10:37:46.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      },
+      {
+        "kind": "catalyst",
         "headline": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
         "date": "Dec 14, 2026",
         "publishedAt": "2026-12-14T09:14:58.000Z",
@@ -247,18 +247,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : tech stocks.",
         "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
-      }
-    ],
-    "oil": [
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
-        "date": "Dec 11, 2026",
-        "publishedAt": "2026-12-11T10:27:34.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Crude oil, Crude.",
-        "link": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000"
       }
     ],
     "bonds": [
@@ -347,6 +335,9 @@
     ]
   },
   "seen": [
+    "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+    "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+    "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
     "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
     "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
     "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
@@ -743,9 +734,6 @@
     "https://www.coindesk.com/markets/2026/11/20/former-point72-head-of-proprietary-research-says-ai-could-turn-data-into-a-new-asset-class-for-wall-street",
     "https://www.coindesk.com/policy/2026/11/20/hong-kong-moves-to-extend-crypto-licensing-rules-to-brokers-advisers-and-custodians",
     "https://www.coindesk.com/policy/2026/11/20/u-s-senated-passes-bill-to-ban-prediction-market-best-on-war-and-death",
-    "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut",
-    "https://www.coindesk.com/tech/2026/11/20/bitcoin-bots-pounced-within-seconds-when-researchers-exposed-their-keys",
-    "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-    "https://www.coindesk.com/policy/2026/11/20/ecb-s-largarde-warns-europe-could-lose-control-of-growing-tokenized-asset-market"
+    "https://www.coindesk.com/tech/2026/11/20/live-news-bitcoin-hovers-just-above-usd61-000-as-anthropic-slides-13-after-nasdaq-debut"
   ]
 }
