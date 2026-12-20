@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:19:21.531Z",
+  "updatedAt": "2026-12-20T21:34:48.402Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -117,16 +117,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : tech stocks.",
         "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-        "date": "Dec 13, 2026",
-        "publishedAt": "2026-12-13T17:32:11.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks"
       }
     ],
     "fed": [
