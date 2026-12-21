@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:34:48.402Z",
+  "updatedAt": "2026-12-21T05:36:57.129Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T05:16:41.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, BTC.",
+        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T00:22:02.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
         "date": "Dec 19, 2026",
         "publishedAt": "2026-12-19T13:00:00.000Z",
@@ -63,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, BTC, crypto.",
         "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin’s year in summary: More pain, less gain",
-        "date": "Dec 18, 2026",
-        "publishedAt": "2026-12-18T12:22:40.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
-        "date": "Dec 18, 2026",
-        "publishedAt": "2026-12-18T10:37:46.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
       }
     ],
     "equities": [
@@ -132,6 +132,16 @@
       }
     ],
     "btc-regulation": [
+      {
+        "kind": "catalyst",
+        "headline": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+        "date": "Dec 20, 2026",
+        "publishedAt": "2026-12-20T22:21:27.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : SEC, crypto rules, Senate.",
+        "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+      },
       {
         "kind": "catalyst",
         "headline": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
@@ -303,6 +313,10 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+    "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
     "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
     "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
     "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
@@ -698,10 +712,6 @@
     "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
     "https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain",
     "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug",
-    "https://www.coindesk.com/markets/2026/11/21/xrp-falls-10-as-long-bets-unwind-and-etf-assets-slip-below-usd1-billion",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-tanks-below-usd57-000-for-the-first-time-in-two-years-and-its-not-alone",
-    "https://www.coindesk.com/policy/2026/11/20/kalshi-races-to-get-ahead-of-new-york-order-that-could-shut-down-exchange",
-    "https://www.coindesk.com/business/2026/11/20/fairmint-plans-tokenized-stock-venue-on-canton-ethereum-under-sec-experiment"
+    "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug"
   ]
 }
