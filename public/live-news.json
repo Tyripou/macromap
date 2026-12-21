@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:14:09.160Z",
+  "updatedAt": "2026-12-21T22:38:36.340Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -31,16 +31,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Tether.",
         "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-        "date": "Dec 14, 2026",
-        "publishedAt": "2026-12-14T18:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoin.",
-        "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
       }
     ],
     "btc": [
@@ -86,6 +76,16 @@
       }
     ],
     "equities": [
+      {
+        "kind": "catalyst",
+        "headline": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T20:34:32.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -309,6 +309,9 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+    "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+    "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
     "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
     "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
     "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
@@ -705,9 +708,6 @@
     "https://www.coindesk.com/markets/2026/11/23/bitcoin-breaks-a-record-streak-of-lower-highs-here-s-what-it-means",
     "https://www.coindesk.com/markets/2026/11/23/u-s-inflation-thanksgiving-trading-crypto-week-ahead",
     "https://www.coindesk.com/tech/2026/11/23/moldyroost-malvertizing-campaign-uses-one-tap-iphone-hacks-to-hunt-crypto-wallet-keys-research-shows",
-    "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-    "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
-    "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-    "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets"
+    "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack"
   ]
 }
