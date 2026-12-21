@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:36:57.129Z",
+  "updatedAt": "2026-12-21T15:14:09.160Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T13:59:30.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin, BTC.",
+        "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T10:02:30.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
         "date": "Dec 21, 2026",
         "publishedAt": "2026-12-21T05:16:41.000Z",
@@ -63,29 +83,19 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-        "date": "Dec 19, 2026",
-        "publishedAt": "2026-12-19T13:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-        "date": "Dec 19, 2026",
-        "publishedAt": "2026-12-19T12:39:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, BTC, crypto.",
-        "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
       }
     ],
     "equities": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T09:18:10.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street, Nasdaq.",
+        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+      },
       {
         "kind": "catalyst",
         "headline": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
@@ -108,6 +118,16 @@
       }
     ],
     "btc-risk-appetite": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T09:18:10.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+      },
       {
         "kind": "catalyst",
         "headline": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
@@ -208,6 +228,16 @@
     "nasdaq": [
       {
         "kind": "catalyst",
+        "headline": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+        "date": "Dec 21, 2026",
+        "publishedAt": "2026-12-21T10:02:30.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
         "date": "Dec 18, 2026",
         "publishedAt": "2026-12-18T10:37:46.000Z",
@@ -215,40 +245,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Nasdaq.",
         "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-        "date": "Dec 14, 2026",
-        "publishedAt": "2026-12-14T09:14:58.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : tech stocks.",
-        "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble"
-      }
-    ],
-    "bonds": [
-      {
-        "kind": "catalyst",
-        "headline": "The bond market is trying to tell us something. Risk assets may not like it",
-        "date": "Dec 14, 2026",
-        "publishedAt": "2026-12-14T12:15:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bond market.",
-        "link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it"
-      }
-    ],
-    "ecb-europe": [
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
-        "date": "Dec 14, 2026",
-        "publishedAt": "2026-12-14T10:09:04.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : European Central Bank.",
-        "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
       }
     ],
     "g-usd": [
@@ -313,6 +309,13 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+    "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+    "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
     "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
     "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
     "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
@@ -705,13 +708,6 @@
     "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
     "https://www.coindesk.com/markets/2026/11/23/cardano-holders-are-turning-down-a-usd4-million-request-for-running-its-flagship-event",
     "https://www.coindesk.com/markets/2026/11/23/bitcoin-sold-for-usd17-000-on-kraken-s-canadian-dollar-market-and-the-trades-stand",
-    "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-    "https://www.coindesk.com/",
-    "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-    "https://www.coindesk.com/tech/2026/11/21/openai-anthropic-and-rivals-seek-ai-agent-rules-to-prevent-commerce-chaos",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-    "https://www.coindesk.com/business/2026/11/21/cross-chain-protocol-chainflip-s-flip-tanks-30-after-suspected-usd4-86-million-vault-drain",
-    "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-    "https://www.coindesk.com/markets/2026/11/21/bitcoin-nodes-could-be-stalled-by-repeating-one-id-50-000-times-ai-found-the-bug"
+    "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets"
   ]
 }
