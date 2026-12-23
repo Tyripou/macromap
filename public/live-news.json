@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:45:40.736Z",
+  "updatedAt": "2026-12-23T20:40:12.295Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -149,16 +149,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : SEC, crypto rules, Senate.",
         "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-        "date": "Dec 16, 2026",
-        "publishedAt": "2026-12-16T18:50:08.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : CFTC, Senate.",
-        "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
       }
     ],
     "btc-usd": [
@@ -203,18 +193,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Nasdaq.",
         "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
-      }
-    ],
-    "middle-east": [
-      {
-        "kind": "catalyst",
-        "headline": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-        "date": "Dec 16, 2026",
-        "publishedAt": "2026-12-16T16:01:47.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Iran.",
-        "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation"
       }
     ],
     "boj-japan": [
