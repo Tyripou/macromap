@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:18:27.681Z",
+  "updatedAt": "2026-12-24T18:43:19.808Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Live updates: Bitcoin makes Christmas push for $50,000",
+        "date": "Dec 24, 2026",
+        "publishedAt": "2026-12-24T13:17:43.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
         "date": "Dec 24, 2026",
         "publishedAt": "2026-12-24T07:41:12.000Z",
@@ -73,16 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin, Crypto.",
         "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-        "date": "Dec 23, 2026",
-        "publishedAt": "2026-12-23T11:05:30.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
       }
     ],
     "equities": [
@@ -117,16 +117,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T11:06:15.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : tech stocks.",
-        "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
       }
     ],
     "btc-regulation": [
@@ -139,18 +129,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : SEC, crypto rules, Senate.",
         "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-      }
-    ],
-    "btc-usd": [
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T11:06:15.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : dollar.",
-        "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
       }
     ],
     "nasdaq": [
@@ -221,6 +199,7 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
     "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
     "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
     "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
@@ -619,7 +598,6 @@
     "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple",
     "https://www.coindesk.com/markets/2026/11/24/bitcoin-s-drop-to-usd55-000-left-a-record-11-6-million-btc-underwater",
     "https://www.coindesk.com/policy/2026/11/24/u-s-seeks-usd1-1-billion-seized-in-binance-hack-as-north-korean-funds-keep-moving",
-    "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt",
-    "https://www.coindesk.com/policy/2026/11/24/south-korea-regulator-backs-bank-controlled-stablecoins-after-months-of-dispute"
+    "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt"
   ]
 }
