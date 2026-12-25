@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:43:19.808Z",
+  "updatedAt": "2026-12-25T01:18:37.045Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -31,16 +31,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Tether.",
         "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-        "date": "Dec 17, 2026",
-        "publishedAt": "2026-12-17T20:44:33.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : stablecoin.",
-        "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027"
       }
     ],
     "btc": [
