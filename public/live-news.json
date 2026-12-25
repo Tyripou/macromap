@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T10:28:04.652Z",
+  "updatedAt": "2026-12-25T18:42:06.023Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -36,6 +36,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T17:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T12:30:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
+      },
+      {
+        "kind": "catalyst",
         "headline": "China moves to ban building, selling and even storing bitcoin mining machines",
         "date": "Dec 25, 2026",
         "publishedAt": "2026-12-25T06:45:19.000Z",
@@ -53,26 +73,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin makes Christmas push for $50,000",
-        "date": "Dec 24, 2026",
-        "publishedAt": "2026-12-24T13:17:43.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-        "date": "Dec 24, 2026",
-        "publishedAt": "2026-12-24T07:41:12.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
       }
     ],
     "equities": [
@@ -100,6 +100,16 @@
     "btc-risk-appetite": [
       {
         "kind": "catalyst",
+        "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T13:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Wall Street.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
         "date": "Dec 25, 2026",
         "publishedAt": "2026-12-25T06:12:21.000Z",
@@ -120,6 +130,16 @@
       }
     ],
     "btc-regulation": [
+      {
+        "kind": "catalyst",
+        "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T13:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : SEC.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+      },
       {
         "kind": "catalyst",
         "headline": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
@@ -161,16 +181,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Nasdaq.",
         "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
-        "date": "Dec 18, 2026",
-        "publishedAt": "2026-12-18T10:37:46.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Nasdaq.",
-        "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
       }
     ],
     "cpi": [
@@ -187,6 +197,12 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+    "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+    "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+    "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+    "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+    "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
     "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
     "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
     "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
@@ -580,12 +596,6 @@
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "https://www.coindesk.com/policy/2026/11/24/utah-moves-to-drop-criminal-pursuit-of-kalshi-after-the-firm-halted-services-there",
     "https://www.coindesk.com/markets/2026/11/24/ai-trade-never-died-traders-see-room-for-market-recovery-despite-bitcoin-s-weakness",
-    "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary",
-    "https://www.coindesk.com/policy/2026/11/24/south-korea-proposes-ending-2017-ico-ban-to-boost-jobs-and-onshore-crypto-investment",
-    "https://www.coindesk.com/markets/2026/11/24/a-wallet-linked-to-popular-crypto-trader-ansem-sold-usd2-million-in-memecoins-as-his-namesake-token-cratered",
-    "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto",
-    "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion",
-    "https://www.coindesk.com/business/2026/11/24/jpmorgan-hsbc-and-stonex-complete-first-digital-gold-trades-in-london",
-    "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple"
+    "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary"
   ]
 }
