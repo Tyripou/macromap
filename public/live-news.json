@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:18:37.045Z",
+  "updatedAt": "2026-12-25T10:28:04.652Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -36,6 +36,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "China moves to ban building, selling and even storing bitcoin mining machines",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T06:45:19.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T06:12:21.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Live updates: Bitcoin makes Christmas push for $50,000",
         "date": "Dec 24, 2026",
         "publishedAt": "2026-12-24T13:17:43.000Z",
@@ -53,26 +73,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-        "date": "Dec 24, 2026",
-        "publishedAt": "2026-12-24T05:59:43.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
-        "date": "Dec 23, 2026",
-        "publishedAt": "2026-12-23T12:56:21.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin, Crypto.",
-        "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
       }
     ],
     "equities": [
@@ -98,6 +98,16 @@
       }
     ],
     "btc-risk-appetite": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
+        "date": "Dec 25, 2026",
+        "publishedAt": "2026-12-25T06:12:21.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : risk appetite, tech stocks.",
+        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
@@ -163,18 +173,6 @@
         "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
       }
     ],
-    "boj-japan": [
-      {
-        "kind": "catalyst",
-        "headline": "Bank of Japan lifts rates to 31-year high as global tightening picks up. Bitcoin barely budges.",
-        "date": "Dec 18, 2026",
-        "publishedAt": "2026-12-18T07:52:10.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bank of Japan, yen.",
-        "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
-      }
-    ],
     "cpi": [
       {
         "kind": "catalyst",
@@ -189,6 +187,9 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+    "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
+    "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
     "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
     "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
     "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
@@ -585,9 +586,6 @@
     "https://www.coindesk.com/tech/2026/11/24/live-updates-bitcoin-pulls-back-to-usd60-000-as-stock-rally-fails-to-budge-crypto",
     "https://www.coindesk.com/daybook-us/2026/11/24/bitcoin-drops-as-november-spot-etf-outflows-increase-to-record-usd4-71-billion",
     "https://www.coindesk.com/business/2026/11/24/jpmorgan-hsbc-and-stonex-complete-first-digital-gold-trades-in-london",
-    "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple",
-    "https://www.coindesk.com/markets/2026/11/24/bitcoin-s-drop-to-usd55-000-left-a-record-11-6-million-btc-underwater",
-    "https://www.coindesk.com/policy/2026/11/24/u-s-seeks-usd1-1-billion-seized-in-binance-hack-as-north-korean-funds-keep-moving",
-    "https://www.coindesk.com/business/2026/11/24/btcs-sells-more-than-half-its-ether-to-repay-usd43-8-million-in-aave-debt"
+    "https://www.coindesk.com/markets/2026/11/24/bitcoin-hands-back-monday-s-nvidia-driven-gains-liquidations-triple"
   ]
 }
