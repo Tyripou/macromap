@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:09:33.562Z",
+  "updatedAt": "2026-12-26T09:55:15.357Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -36,6 +36,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+        "date": "Dec 26, 2026",
+        "publishedAt": "2026-12-26T02:00:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : bitcoin.",
+        "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
         "date": "Dec 25, 2026",
         "publishedAt": "2026-12-25T17:00:00.000Z",
@@ -63,16 +73,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin.",
         "link": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-        "date": "Dec 25, 2026",
-        "publishedAt": "2026-12-25T06:12:21.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
       }
     ],
     "equities": [
@@ -197,6 +197,7 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
     "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
     "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
     "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
@@ -595,7 +596,6 @@
     "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one",
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
     "https://www.coindesk.com/policy/2026/11/24/utah-moves-to-drop-criminal-pursuit-of-kalshi-after-the-firm-halted-services-there",
-    "https://www.coindesk.com/markets/2026/11/24/ai-trade-never-died-traders-see-room-for-market-recovery-despite-bitcoin-s-weakness",
-    "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary"
+    "https://www.coindesk.com/markets/2026/11/24/ai-trade-never-died-traders-see-room-for-market-recovery-despite-bitcoin-s-weakness"
   ]
 }
