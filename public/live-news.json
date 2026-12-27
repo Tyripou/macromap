@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:13:20.705Z",
+  "updatedAt": "2026-12-27T19:44:57.607Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -24,6 +24,16 @@
       }
     ],
     "btc": [
+      {
+        "kind": "catalyst",
+        "headline": "How to talk to journalists: State of Crypto",
+        "date": "Dec 27, 2026",
+        "publishedAt": "2026-12-27T19:30:00.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Crypto.",
+        "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+      },
       {
         "kind": "catalyst",
         "headline": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
@@ -53,16 +63,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin.",
         "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-        "date": "Dec 25, 2026",
-        "publishedAt": "2026-12-25T17:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin.",
-        "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
       }
     ],
     "equities": [
@@ -187,6 +187,7 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
     "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
     "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
     "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
@@ -585,7 +586,6 @@
     "https://www.coindesk.com/markets/2026/11/25/ten-accounts-drove-all-of-the-xrp-ledger-s-trading-growth-last-quarter",
     "https://www.coindesk.com/markets/2026/11/25/crypto-traders-can-now-hedge-nvidia-and-oil-bets-on-derive",
     "https://www.coindesk.com/markets/2026/11/23/a-year-after-buying-bitcoin-czech-central-bank-won-t-say-what-it-s-worth",
-    "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one",
-    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+    "https://www.coindesk.com/policy/2026/11/24/trump-says-he-s-willing-to-give-nvidia-s-huang-a-pardon-doesn-t-think-he-needs-one"
   ]
 }
