@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:26:08.087Z",
+  "updatedAt": "2026-12-28T22:25:36.744Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -24,6 +24,16 @@
       }
     ],
     "btc": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "date": "Dec 28, 2026",
+        "publishedAt": "2026-12-28T20:34:24.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Crypto.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
+      },
       {
         "kind": "catalyst",
         "headline": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
@@ -53,28 +63,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Crypto.",
         "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-        "date": "Dec 26, 2026",
-        "publishedAt": "2026-12-26T17:30:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-      }
-    ],
-    "equities": [
-      {
-        "kind": "catalyst",
-        "headline": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-        "date": "Dec 21, 2026",
-        "publishedAt": "2026-12-21T20:34:32.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
       }
     ],
     "btc-risk-appetite": [
@@ -100,6 +88,16 @@
       }
     ],
     "btc-regulation": [
+      {
+        "kind": "catalyst",
+        "headline": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+        "date": "Dec 28, 2026",
+        "publishedAt": "2026-12-28T20:34:24.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : SEC.",
+        "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
+      },
       {
         "kind": "catalyst",
         "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
@@ -159,6 +157,7 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
     "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
     "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
     "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
@@ -557,7 +556,6 @@
     "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
     "https://www.coindesk.com/daybook-us/2026/11/25/fed-s-preferred-inflation-gauge-lands-with-a-december-rate-increase-already-priced-in",
     "https://www.coindesk.com/markets/2026/11/25/ether-defi-fall-twice-as-hard-as-bitcoin-as-equities-selloff-resumes",
-    "https://www.coindesk.com/business/2026/11/25/italy-s-unicredit-debuts-six-year-bitcoin-certificate-with-100-capital-protection-and-65-cap",
-    "https://www.coindesk.com/markets/2026/11/25/bitcoin-hasn-t-paid-its-holders-for-the-risk-it-carries-and-now-gold-is-doing-the-same"
+    "https://www.coindesk.com/business/2026/11/25/italy-s-unicredit-debuts-six-year-bitcoin-certificate-with-100-capital-protection-and-65-cap"
   ]
 }
