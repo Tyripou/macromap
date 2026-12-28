@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:44:57.607Z",
+  "updatedAt": "2026-12-28T01:03:46.766Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -129,16 +129,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : SEC.",
         "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-        "date": "Dec 20, 2026",
-        "publishedAt": "2026-12-20T22:21:27.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : SEC, crypto rules, Senate.",
-        "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
       }
     ],
     "nasdaq": [
