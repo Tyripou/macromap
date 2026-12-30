@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:58:56.680Z",
+  "updatedAt": "2026-12-30T23:37:24.406Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T21:43:03.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
         "date": "Dec 30, 2026",
         "publishedAt": "2026-12-30T15:00:53.000Z",
@@ -73,16 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : bitcoin, crypto.",
         "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-        "date": "Dec 30, 2026",
-        "publishedAt": "2026-12-30T04:50:01.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
       }
     ],
     "btc-risk-appetite": [
@@ -132,6 +132,16 @@
     "nasdaq": [
       {
         "kind": "catalyst",
+        "headline": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T19:32:04.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Nasdaq.",
+        "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      },
+      {
+        "kind": "catalyst",
         "headline": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
         "date": "Dec 24, 2026",
         "publishedAt": "2026-12-24T05:28:15.000Z",
@@ -176,9 +186,24 @@
         "why": "L'article évoque : gold.",
         "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
       }
+    ],
+    "fomc": [
+      {
+        "kind": "catalyst",
+        "headline": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T19:32:04.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : FOMC, Federal Open Market Committee, FOMC minutes.",
+        "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
+      }
     ]
   },
   "seen": [
+    "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+    "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
     "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
     "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
     "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
@@ -575,9 +600,6 @@
     "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
     "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
     "https://www.coindesk.com/tech/2026/11/26/a-tiny-payment-can-expose-the-ip-address-behind-a-bitcoin-wallet-developer-finds",
-    "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
-    "https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange",
-    "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-    "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information"
+    "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases"
   ]
 }
