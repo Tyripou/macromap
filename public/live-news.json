@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-30T06:20:31.278Z",
+  "updatedAt": "2026-12-30T16:58:56.680Z",
   "byFactor": {
     "btc-crypto-liquidity": [
+      {
+        "kind": "catalyst",
+        "headline": "New York says new stablecoin regime meets GENIUS Act standards",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T16:47:55.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : stablecoin.",
+        "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T15:00:53.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : stablecoins.",
+        "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026"
+      },
       {
         "kind": "catalyst",
         "headline": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
@@ -26,6 +46,26 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T15:00:53.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Crypto.",
+        "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026"
+      },
+      {
+        "kind": "catalyst",
+        "headline": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+        "date": "Dec 30, 2026",
+        "publishedAt": "2026-12-30T11:55:26.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Crypto.",
+        "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
+      },
+      {
+        "kind": "catalyst",
         "headline": "Here's how bitcoin and XRP bear markets keep getting deeper",
         "date": "Dec 30, 2026",
         "publishedAt": "2026-12-30T05:47:16.000Z",
@@ -43,26 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-        "date": "Dec 29, 2026",
-        "publishedAt": "2026-12-29T12:58:52.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin, crypto.",
-        "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-        "date": "Dec 29, 2026",
-        "publishedAt": "2026-12-29T11:15:28.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : bitcoin, crypto.",
-        "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
       }
     ],
     "btc-risk-appetite": [
@@ -121,18 +141,6 @@
         "link": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
       }
     ],
-    "cpi": [
-      {
-        "kind": "catalyst",
-        "headline": "Live updates: Bitcoin trading near $47,000 as fresh inflation data will keep Fed on hawkish path",
-        "date": "Dec 23, 2026",
-        "publishedAt": "2026-12-23T12:56:21.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : inflation data, inflation.",
-        "link": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-      }
-    ],
     "g-safe-haven": [
       {
         "kind": "catalyst",
@@ -171,6 +179,14 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+    "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+    "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+    "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+    "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+    "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+    "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+    "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
     "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
     "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
     "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
@@ -562,14 +578,6 @@
     "https://www.coindesk.com/markets/2026/11/26/bitcoin-s-dormant-supply-rises-a-behavior-seen-during-previous-bear-market-bottoming-phases",
     "https://www.coindesk.com/coindesk-indices/2026/11/26/crypto-for-advisors-four-questions-to-ask-before-trusting-a-crypto-exchange",
     "https://www.coindesk.com/business/2026/11/26/spain-gives-anti-laundering-unit-power-to-freeze-crypto-accounts-without-a-judge",
-    "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information",
-    "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-    "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
-    "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-    "https://www.coindesk.com/markets/2026/11/26/nvidia-shipment-freeze-and-u-s-chip-curbs-put-ai-stocks-under-pressure",
-    "https://www.coindesk.com/policy/2026/11/26/new-york-attorney-general-wins-usd1-4-billion-ruling-against-founders-of-crypto-trading-firm-novatech",
-    "https://www.coindesk.com/markets/2026/11/26/usd7-billion-of-bitcoin-options-expire-friday-and-the-biggest-bets-look-starkly-different-from-october",
-    "https://www.coindesk.com/tech/2026/11/26/zcash-developers-want-users-to-move-usd300-million-out-of-an-older-privacy-system",
-    "https://www.coindesk.com/markets/2026/11/26/hackers-hijacked-1-000-plus-bitcoin-mines-in-one-second-by-faking-internet-routes"
+    "https://www.coindesk.com/tech/2026/11/26/standard-chartered-s-zodia-custody-suffers-data-breach-exposing-client-information"
   ]
 }
