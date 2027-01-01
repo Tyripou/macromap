@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:50:37.090Z",
+  "updatedAt": "2027-01-01T17:22:10.827Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+        "date": "Jan 1, 2027",
+        "publishedAt": "2027-01-01T16:13:16.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto.",
+        "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+      },
+      {
+        "kind": "catalyst",
         "headline": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
         "date": "Dec 31, 2026",
         "publishedAt": "2026-12-31T16:02:46.000Z",
@@ -73,31 +83,19 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Bitcoin.",
         "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-        "date": "Dec 30, 2026",
-        "publishedAt": "2026-12-30T21:43:03.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-      }
-    ],
-    "btc-risk-appetite": [
-      {
-        "kind": "catalyst",
-        "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
-        "date": "Dec 25, 2026",
-        "publishedAt": "2026-12-25T13:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Wall Street.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
       }
     ],
     "btc-regulation": [
+      {
+        "kind": "catalyst",
+        "headline": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+        "date": "Jan 1, 2027",
+        "publishedAt": "2027-01-01T16:13:16.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : crypto legislation, Senate.",
+        "link": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+      },
       {
         "kind": "catalyst",
         "headline": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
@@ -107,16 +105,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : SEC.",
         "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "The SEC is breaking down the barriers between Wall Street and crypto",
-        "date": "Dec 25, 2026",
-        "publishedAt": "2026-12-25T13:00:00.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : SEC.",
-        "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
       }
     ],
     "nasdaq": [
@@ -203,6 +191,8 @@
     ]
   },
   "seen": [
+    "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+    "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
     "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
     "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing",
     "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
@@ -600,8 +590,6 @@
     "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
     "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
     "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-    "https://www.coindesk.com/markets/2026/11/27/bitcoin-tops-usd61-000-as-nasdaq-futures-extend-wednesday-s-rebound",
-    "https://www.coindesk.com/markets/2026/11/27/monero-suffers-biggest-single-day-slide-in-over-5-months-here-s-why"
+    "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years"
   ]
 }
