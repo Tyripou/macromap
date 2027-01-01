@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:23:12.954Z",
+  "updatedAt": "2027-01-01T06:50:37.090Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -95,16 +95,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Wall Street.",
         "link": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin jumps above $50,000 as oil slides and tech stocks bounce",
-        "date": "Dec 25, 2026",
-        "publishedAt": "2026-12-25T06:12:21.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : risk appetite, tech stocks.",
-        "link": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
       }
     ],
     "btc-regulation": [
