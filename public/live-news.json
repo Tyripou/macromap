@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:35:24.378Z",
+  "updatedAt": "2027-01-02T06:07:31.138Z",
   "byFactor": {
     "btc-crypto-liquidity": [
       {
@@ -46,6 +46,16 @@
     "btc": [
       {
         "kind": "catalyst",
+        "headline": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+        "date": "Jan 2, 2027",
+        "publishedAt": "2027-01-02T02:25:08.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Bitcoin.",
+        "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+      },
+      {
+        "kind": "catalyst",
         "headline": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
         "date": "Jan 1, 2027",
         "publishedAt": "2027-01-01T16:13:16.000Z",
@@ -73,16 +83,6 @@
         "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
         "why": "L'article évoque : Crypto.",
         "link": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
-      },
-      {
-        "kind": "catalyst",
-        "headline": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-        "date": "Dec 31, 2026",
-        "publishedAt": "2026-12-31T04:39:51.000Z",
-        "source": "CoinDesk",
-        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
-        "why": "L'article évoque : Bitcoin.",
-        "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
       }
     ],
     "btc-regulation": [
@@ -188,9 +188,22 @@
         "why": "L'article évoque : Bond market.",
         "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
       }
+    ],
+    "middle-east": [
+      {
+        "kind": "catalyst",
+        "headline": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+        "date": "Jan 2, 2027",
+        "publishedAt": "2027-01-02T02:25:08.000Z",
+        "source": "CoinDesk",
+        "summary": "Article rattaché automatiquement à ce facteur par mots-clés.",
+        "why": "L'article évoque : Iran.",
+        "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
+      }
     ]
   },
   "seen": [
+    "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
     "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
     "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
     "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
@@ -589,7 +602,6 @@
     "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
     "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
     "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-    "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-    "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years"
+    "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin"
   ]
 }
